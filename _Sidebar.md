@@ -1,1 +1,1 @@
-[Home](https://github.com/KnedlikMCPE/Knedliks-modded-minecraft-wiki/wiki)
+[**Home**](https://github.com/KnedlikMCPE/Knedliks-modded-minecraft-wiki/wiki)
