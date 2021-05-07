@@ -1,1 +1,4 @@
-Welcome to the Knedliks-modded-minecraft-wiki wiki!
+**Welcome to Knedlik's modded Minecraft wiki!**
+
+***
+**Pages and categories**
